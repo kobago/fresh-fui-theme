@@ -1,0 +1,38 @@
+{
+  "$schema": "https://raw.githubusercontent.com/sinelaw/fresh/main/crates/fresh-editor/plugins/schemas/package.schema.json",
+  "name": "fui-theme",
+  "version": "0.1.0",
+  "description": "Futuristic UI (sci-fi HUD) themes: dark ground, one luminous accent, thin lines. Cyan / Amber / Green.",
+  "type": "theme-pack",
+  "author": "kobago",
+  "license": "MIT",
+  "repository": "https://github.com/kobago/fresh-fui-theme",
+  "keywords": [
+    "fui",
+    "sci-fi",
+    "hud",
+    "dark",
+    "cyan",
+    "amber",
+    "green"
+  ],
+  "fresh": {
+    "themes": [
+      {
+        "name": "fui-cyan",
+        "file": "themes/fui-cyan.json",
+        "variant": "dark"
+      },
+      {
+        "name": "fui-amber",
+        "file": "themes/fui-amber.json",
+        "variant": "dark"
+      },
+      {
+        "name": "fui-green",
+        "file": "themes/fui-green.json",
+        "variant": "dark"
+      }
+    ]
+  }
+}
